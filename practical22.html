@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio - GitHub Pages</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Yash Thakur</h1>
+    <p>B.E. CSE Student | Web Developer</p>
+  </header>
+  <main>
+    <section>
+      <h2>About Me</h2>
+      <p>This website is a static site built with HTML5 and CSS3 and hosted on GitHub Pages.</p>
+    </section>
+    <section>
+      <h2>Projects</h2>
+      <ul>
+        <li>Personal Profile Page</li>
+        <li>Responsive Food Menu</li>
+        <li>College Event Website</li>
+      </ul>
+    </section>
+  </main>
+  <footer>&copy; 2026 Yash Thakur</footer>
+</body>
+</html>
+File: style.css
+body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f6f8; color: #333; } header { background-color: #24292e; color: #fff; text-align: center; padding: 30px 15px; } main { max-width: 700px; margin: 25px auto; padding: 0 15px; }
+section { background: #fff; padding: 15px 20px; margin-bottom: 15px; border-radius: 8px; } h2 { color: #0366d6; }
+footer { text-align: center; padding: 15px; color: #777; }
+File: deploy-commands.txt
+# Run inside the website folder (index.html, style.css)
+git init
+git add .
+git commit -m "Add static website"
+git branch -M main
+git remote add origin https://github.com/<username>/my-portfolio.git
+git push -u origin main
+
+# On GitHub: Repository > Settings > Pages
+#   Source : Deploy from a branch
+#   Branch : main  /(root)   -> Save
+# Site URL: https://<username>.github.io/my-portfolio/
