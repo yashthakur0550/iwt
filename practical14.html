@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 14 - Food Menu using Flexbox</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff8f0;
+    }
+
+    header {
+      background-color: #d35400;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Flex container: direction, wrapping, alignment and spacing */
+    .menu {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+      padding: 25px;
+    }
+
+    /* Flex items: sizing */
+    .item {
+      flex: 1 1 250px;        /* grow, shrink, basis */
+      max-width: 300px;
+      background-color: #fff;
+      border: 2px solid #e67e22;
+      border-radius: 10px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .item .pic {
+      height: 100px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      text-align: center;
+      font-size: 50px;
+      line-height: 100px;
+      background-color: #fdebd0;
+    }
+
+    .item h3 { color: #d35400; margin-bottom: 6px; }
+    .item p  { font-size: 14px; color: #555; margin-bottom: 10px; flex-grow: 1; }
+
+    .item .bottom {
+      display: flex;
+      justify-content: space-between;   /* price left, button right */
+      align-items: center;
+    }
+    .price { font-weight: bold; color: #c0392b; }
+
+    button {
+      background-color: #d35400;
+      color: #fff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tasty Bites Restaurant</h1>
+    <p>Our Food Menu</p>
+  </header>
+
+  <section class="menu">
+    <div class="item">
+      <div class="pic">  </div>
+      <h3>Veg Pizza</h3>
+      <p>Cheese pizza loaded with fresh vegetables.</p>
+      <div class="bottom"><span class="price">Rs. 249</span><button>Order</button></div>
+    </div>
+
+    <div class="item">
+      <div class="pic">  </div>
+      <h3>Burger</h3>
+      <p>Crispy patty with lettuce, tomato and sauce.</p>
+      <div class="bottom"><span class="price">Rs. 129</span><button>Order</button></div>
+    </div>
+
+    <div class="item">
+      <div class="pic">  </div>
+      <h3>Pasta</h3>
+      <p>Creamy white sauce pasta with herbs.</p>
+      <div class="bottom"><span class="price">Rs. 189</span><button>Order</button></div>
+    </div>
+
+    <div class="item">
+      <div class="pic">  </div>
+      <h3>Tacos</h3>
+      <p>Soft tacos stuffed with spicy filling.</p>
+      <div class="bottom"><span class="price">Rs. 159</span><button>Order</button></div>
+    </div>
+
+    <div class="item">
+      <div class="pic">  </div>
+      <h3>French Fries</h3>
+      <p>Golden crispy fries with peri-peri masala.</p>
+      <div class="bottom"><span class="price">Rs. 99</span><button>Order</button></div>
+    </div>
+
+    <div class="item">
+      <div class="pic">  </div>
+      <h3>Cold Drink</h3>
+      <p>Chilled soft drink to go with your meal.</p>
+      <div class="bottom"><span class="price">Rs. 49</span><button>Order</button></div>
+    </div>
+  </section>
+</body>
+</html>
