@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f6f8; color: #333; }
+
+    /* Consistent colour scheme: blue (primary), green (success), red (error) */
+    header { background-color: #1f3a5f; color: #fff; padding: 15px 30px;
+             display: flex; justify-content: space-between; align-items: center; }
+    nav a { color: #fff; margin-left: 20px; text-decoration: none; padding: 6px 10px;
+            border-radius: 4px; }
+    nav a:hover, nav a.active { background-color: #2e86c1; }
+
+    .container { max-width: 900px; margin: 25px auto; padding: 0 15px; }
+    .section { background-color: #fff; padding: 20px; margin-bottom: 20px; border-radius: 8px;
+               box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15); }
+    h2 { color: #1f3a5f; margin-top: 0; }
+
+    .info-grid { display: flex; gap: 15px; }
+    .info-box { flex: 1; text-align: center; padding: 15px; background-color: #eaf4fc;
+                border-radius: 6px; }
+    .info-box strong { display: block; font-size: 26px; color: #2e86c1; }
+
+    label { display: block; margin: 10px 0 4px; font-weight: bold; }
+    input, textarea { width: 100%; padding: 8px; border: 1px solid #aaa; border-radius: 4px; }
+    input:focus, textarea:focus { outline: 2px solid #2e86c1; }
+
+    .btn { padding: 9px 20px; border: none; border-radius: 4px; color: #fff; cursor: pointer;
+           margin-top: 12px; font-size: 15px; }
+    .btn-primary { background-color: #2e86c1; }
+    .btn-secondary { background-color: #7f8c8d; }
+    .btn:hover { opacity: 0.85; }
+
+    /* Feedback messages */
+    .msg { padding: 10px 15px; border-radius: 4px; margin-bottom: 10px; }
+    .success { background-color: #d5f5e3; color: #1e8449; border-left: 5px solid #27ae60; }
+    .error   { background-color: #fadbd8; color: #922b21; border-left: 5px solid #e74c3c; }
+    footer { text-align: center; padding: 15px; color: #777; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Student Portal</h1>
+    <nav>
+      <a href="#" class="active">Dashboard</a>
+      <a href="#">Courses</a>
+      <a href="#">Results</a>
+      <a href="#">Feedback</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="section">
