@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment 13 - Product Cards</title>
+  <style>
+    /* box-sizing: width/height include padding and border */
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 30px;
+      font-family: Arial, sans-serif;
+      background-color: #eef2f7;
+    }
+
+    h1 { text-align: center; color: #1f3a5f; }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .card {
+      width: 260px;
+      height: 340px;
+      margin: 10px;                  /* space outside the card */
+      padding: 20px;                 /* space inside the card  */
+      border: 3px solid #1f3a5f;     /* border */
+      border-radius: 12px;
+      background-color: #ffffff;     /* background */
+      text-align: center;
+    }
+
+    .card .banner {
+      height: 120px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      color: #fff;
+      font-size: 22px;
+      line-height: 120px;
+    }
+
+    .card h2 { margin: 0 0 8px; color: #1f3a5f; }
+    .card p  { margin: 0 0 12px; color: #444; font-size: 14px; }
+    .price   { font-weight: bold; color: #c0392b; font-size: 18px; }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 18px;
+      background-color: #1f3a5f;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .b1 { background-color: #2e86c1; }
+    .b2 { background-color: #28b463; }
+    .b3 { background-color: #af7ac5; }
+  </style>
+</head>
+<body>
+  <h1>Our Products and Services</h1>
+
+  <div class="container">
+    <div class="card">
+      <div class="banner b1">Web Design</div>
+      <h2>Web Design</h2>
+      <p>Modern and responsive websites for your business.</p>
+      <span class="price">Rs. 5,000</span><br>
+      <a href="#">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="banner b2">Hosting</div>
+      <h2>Web Hosting</h2>
+      <p>Fast and secure hosting with 99.9% uptime.</p>
+      <span class="price">Rs. 1,200</span><br>
+      <a href="#">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="banner b3">SEO</div>
+      <h2>SEO Service</h2>
+      <p>Improve your website ranking on search engines.</p>
+      <span class="price">Rs. 3,000</span><br>
+      <a href="#">Buy Now</a>
+    </div>
+  </div>
+</body>
+</html>
