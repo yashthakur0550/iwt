@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Viewport meta tag: makes the page fit the device width -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 15 - Responsive News Portal</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 1rem;                 /* relative unit */
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: #222;
+      color: #fff;
+      text-align: center;
+      padding: 2vh 5vw;                /* viewport units */
+    }
+
+    nav { background-color: #c0392b; display: flex; flex-wrap: wrap; }
+    nav a {
+      flex: 1;
+      color: #fff;
+      text-align: center;
+      padding: 0.8em;
+      text-decoration: none;
+    }
+
+    /* Default (mobile first): single column */
+    .news {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1em;
+      padding: 1em;
+    }
+
+    .story {
+      background-color: #fff;
+      padding: 1em;
+      border-left: 5px solid #c0392b;
+      border-radius: 4px;
+    }
+    .story h2 { font-size: 1.2em; margin-bottom: 0.4em; }
+    .story p  { font-size: 0.9em; color: #555; }
+    .story.top { background-color: #fdedec; }
+
+    footer {
+      background-color: #222;
+      color: #fff;
+      text-align: center;
+      padding: 1em;
+    }
+
+    /* Tablet: 2 columns (breakpoint at 600px) */
+    @media (min-width: 600px) {
+      .news { grid-template-columns: repeat(2, 1fr); }
+      .story.top { grid-column: span 2; }
+    }
+    /* Desktop: 3 columns (breakpoint at 992px) */
+    @media (min-width: 992px) {
+      .news { grid-template-columns: repeat(3, 1fr); }
+      .story.top { grid-column: span 3; }
+      header h1 { font-size: 2.5em; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Daily Chronicle</h1>
+    <p>Your trusted source of news</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">India</a>
+    <a href="#">World</a>
+    <a href="#">Sports</a>
+    <a href="#">Tech</a>
+  </nav>
+
+  <main class="news">
+    <article class="story top">
+      <h2>Top Story: New Education Policy Announced</h2>
+      <p>The government has announced major reforms in higher education focusing on skill development and research.</p>
+    </article>
+    <article class="story">
+      <h2>Tech Giants Launch New AI Tools</h2>
+      <p>Several companies unveiled new AI products aimed at students and developers.</p>
+    </article>
+    <article class="story">
+      <h2>India Wins Thrilling Cricket Match</h2>
+      <p>A last-over finish gave the home team a memorable victory.</p>
+    </article>
+    <article class="story">
+      <h2>Monsoon Arrives Earlier This Year</h2>
+      <p>Weather department predicts good rainfall across northern states.</p>
+    </article>
+    <article class="story">
+      <h2>Startup Funding Reaches New High</h2>
+      <p>Indian startups raised record funding in the last quarter.</p>
+    </article>
+    <article class="story">
+      <h2>New Metro Line Opens to Public</h2>
+      <p>The new line is expected to reduce travel time for thousands of commuters.</p>
+    </article>
+  </main>
+
+  <footer>&copy; 2026 Daily Chronicle</footer>
+</body>
+</html>
