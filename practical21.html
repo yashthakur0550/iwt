@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Event (Optimised)</title>
+
+  <!-- Preload the main (above-the-fold) image -->
+  <link rel="preload" as="image" href="images/event-800.webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Tech Fest 2026</h1>
+
+  <!-- Responsive, compressed images: WebP with JPEG fallback, correct sizes -->
+  <picture>
+    <source type="image/webp" srcset="images/event-400.webp 400w, images/event-800.webp 800w"
+            sizes="(max-width: 600px) 100vw, 600px">
+    <img src="images/event-800.jpg" width="600" height="338"
+         alt="Tech Fest poster" fetchpriority="high">
+  </picture>
+
+  <p>Join us for the biggest technical festival of the year.</p>
+
+  <!-- Below-the-fold images are loaded lazily -->
+  <div class="row">
+    <img src="images/event-400.webp" width="300" height="169" loading="lazy" alt="Poster small view">
+    <img src="images/event-400.webp" width="300" height="169" loading="lazy" alt="Poster gallery view">
+  </div>
+
+  <!-- Video is not downloaded until the user plays it -->
+  <video controls preload="none" width="600" poster="images/event-400.webp">
+    <source src="images/promo.webm" type="video/webm">
+  </video>
+</body>
+</html>
+File: before.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Event (Unoptimised)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Tech Fest 2026</h1>
+  <!-- 2400px wide, 2.2 MB image used at 600px -->
+  <img src="images/event_original.jpg" alt="Tech Fest poster" style="width:600px">
+  <p>Join us for the biggest technical festival of the year.</p>
+  <img src="images/event_original.jpg?2" alt="Tech Fest poster again" style="width:300px">
+  <img src="images/event_original.jpg?3" alt="Tech Fest poster third" style="width:300px">
+</body>
+</html>
+File: style.css
+/* style.css - original source */
+body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f6f8; }
+h1   { color: #1f3a5f; }
+img, video { max-width: 100%; height: auto; border-radius: 8px; }
+.row { display: flex; gap: 15px; flex-wrap: wrap; margin: 15px 0; }
