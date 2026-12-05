@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #eef2f7; }
+    form { width: 450px; margin: 20px auto; background: #fff; padding: 20px;
+           border-radius: 8px; border: 1px solid #ccc; }
+    h2 { text-align: center; color: #1f3a5f; margin-top: 0; }
+    label { display: inline-block; margin-top: 10px; font-weight: bold; }
+    input[type=text], input[type=password], select, textarea { width: 100%; padding: 6px; }
+    button { margin-top: 15px; padding: 8px 18px; }
+  </style>
+</head>
+<body>
+  <form action="#" method="post">
+    <h2>Student Registration</h2>
+
+    <label for="name">Full Name</label><br>
+    <input type="text" id="name" name="name" placeholder="Enter your name"><br>
+
+    <label for="pass">Password</label><br>
+    <input type="password" id="pass" name="pass"><br>
+
+    <label>Gender</label><br>
+    <input type="radio" id="m" name="gender" value="male"> <label for="m">Male</label>
+    <input type="radio" id="f" name="gender" value="female"> <label for="f">Female</label>
+    <input type="radio" id="o" name="gender" value="other"> <label for="o">Other</label><br>
+
+    <label>Hobbies</label><br>
+    <input type="checkbox" name="hobby" value="reading"> Reading
+    <input type="checkbox" name="hobby" value="sports"> Sports
+    <input type="checkbox" name="hobby" value="music"> Music<br>
+
+    <label for="course">Course</label><br>
+    <select id="course" name="course">
+      <option>B.E. CSE</option>
+      <option>B.E. ECE</option>
+      <option>B.E. Mechanical</option>
+    </select><br>
+
+    <label for="addr">Address</label><br>
+    <textarea id="addr" name="addr" rows="3"></textarea><br>
+
+    <button type="submit">Register</button>
+    <button type="reset">Reset</button>
+    <button type="button">Cancel</button>
+  </form>
+</body>
+</html>
