@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment 16 - Pseudo-classes and Pseudo-elements</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      padding: 30px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    h1 { color: #1f3a5f; text-align: center; }
+
+    /* ---------- PSEUDO-CLASSES ---------- */
+    a:link    { color: #2980b9; }
+    a:visited { color: #8e44ad; }
+    a:hover   { color: #e74c3c; text-decoration: underline; }
+
+    button { padding: 10px 20px; border: none; background-color: #1f3a5f; color: #fff; border-radius: 5px; cursor: pointer; }
+    button:hover  { background-color: #2e86c1; }
+    button:active { background-color: #e67e22; }
+
+    input { padding: 8px; margin: 8px 0; border: 2px solid #ccc; border-radius: 4px; }
+    input:focus { border-color: #2e86c1; outline: none; background-color: #eaf4fc; }
+
+    ul.list li:first-child { font-weight: bold; color: #c0392b; }
+    ul.list li:last-child  { font-style: italic; color: #27ae60; }
+    ul.list li:nth-child(even) { background-color: #dfe9f3; }
+
+    /* ---------- PSEUDO-ELEMENTS ---------- */
+    p.intro::first-letter { font-size: 2.5em; color: #c0392b; font-weight: bold; }
+    p.intro::first-line   { color: #1f3a5f; font-weight: bold; }
+    ::selection { background-color: #f1c40f; color: #000; }
+
+    /* ::before and ::after insert content without changing the HTML */
+    .heading::before { content: "★ "; color: #f39c12; }
+    .heading::after  { content: " ★"; color: #f39c12; }
+
+    .required::after { content: " *"; color: red; }
+
+    .note::before {
+      content: "Note: ";
+      font-weight: bold;
+      color: #fff;
+      background-color: #27ae60;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+
+    a.external::after { content: " ↗"; font-size: 0.8em; }
+  </style>
+</head>
+<body>
+  <h1>Pseudo-classes &amp; Pseudo-elements</h1>
+
+  <h2>Pseudo-classes</h2>
+  <p>Link: <a href="https://www.google.com" class="external">Visit Google</a> (hover over me)</p>
+  <p><button>Hover / Click Me</button></p>
+  <p><input type="text" placeholder="Click here (focus)"></p>
+
+  <ul class="list">
+    <li>First item (first-child)</li>
+    <li>Second item (even)</li>
+    <li>Third item</li>
+    <li>Fourth item (even)</li>
+    <li>Last item (last-child)</li>
+  </ul>
+
+  <h2>Pseudo-elements</h2>
+  <p class="intro">This paragraph uses first-letter and first-line pseudo-elements to style its beginning. Select this text to see the ::selection effect.</p>
+
+  <h3 class="heading">Decorated Heading</h3>
+  <p class="required">Student Name</p>
+  <p class="note">This note label is added using ::before without editing the HTML.</p>
+</body>
+</html>
