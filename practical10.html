@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f6f8; color: #222;
+           font-size: 18px; line-height: 1.5; }
+
+    /* Skip link: visible only when focused by keyboard */
+    .skip-link { position: absolute; left: -999px; background: #000; color: #fff; padding: 10px; }
+    .skip-link:focus { left: 10px; top: 10px; }
+
+    header { background-color: #1f3a5f; color: #fff; padding: 15px 30px; }
+    nav ul { list-style: none; margin: 10px 0 0; padding: 0; display: flex; gap: 15px; }
+    nav a { color: #fff; padding: 6px 10px; text-decoration: underline; }
+
+    /* Clear focus indicator for keyboard users */
+    a:focus, button:focus, input:focus, select:focus { outline: 3px solid #f1c40f; outline- offset: 2px; }
+
+    main { max-width: 800px; margin: 20px auto; padding: 0 15px; }
+    section { background: #fff; padding: 20px; margin-bottom: 20px; border-radius: 8px; }
+    img { max-width: 100%; height: auto; }
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input, select { width: 100%; padding: 8px; font-size: 16px; border: 2px solid #555; }
+    button { margin-top: 15px; padding: 10px 20px; font-size: 16px; background: #1f3a5f; color: #fff; border: none; }
+    .hint { font-size: 14px; color: #444; }
+    .required { color: #b30000; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <h1>Student Portal</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#main">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="courses" aria-labelledby="courses-heading">
+      <h2 id="courses-heading">Our Campus</h2>
+      <!-- Meaningful alternative text -->
+      <img src="images/campus.jpg" width="400" height="267"
+           alt="Students walking across the green college campus">
+      <p>Visit our campus to see our modern labs and library.</p>
+    </section>
